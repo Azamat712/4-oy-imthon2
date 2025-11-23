@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>imthon2</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="main.css">
+    
+</head>
+<body>
+  <header class="site-header container">
+    <div class="brand"><img src="./images/INSURE.png" alt=""></div> 
+    <nav class="main-nav">
+      <a href="#" class="nav-link">How we work</a>
+      <a href="#" class="nav-link">Blog</a>
+      <a href="#" class="nav-link">Account</a>
+      <button class="btn-outline">View plans</button>
+    </nav>
+
+    <button id="menuToggle" class="mobile-toggle" aria-label="Open menu">☰</button>
+  </header>
+
+  <nav id="mobileNav" class="mobile-nav">
+    <a href="#">How we work</a>
+    <a href="#">Blog</a>
+    <a href="#">Account</a>
+    <a href="#" class="btn-outline">View plans</a>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <div class="hero-inner container">
+        <div class="hero-text">
+          <h1>Humanizing your insurance.</h1>
+          <p class="lead">
+            Get your life insurance coverage easier and faster. We blend our expertise and technology to help you find the plan that’s right for you.
+          </p>
+          <div class="hero-actions">
+            <button class="btn-primary">View plans</button>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+            <img src="./images/Bitmap Copy.png" alt="family walking" />
+          
+        </div>
+      </div>
+    </section>
+
+    <section class="different container">
+      <h2 class="section-title">We're different</h2>
+
+      <div class="feature-cards">
+        <article class="feature">
+          <div class="feature-icon"><img src="./images/chaqmoq.png" alt=""></div>
+          <h3>Snappy Process</h3>
+          <p>Our application process can be completed in minutes, not hours. Our application process can be completed in minutes, not hours. Don’t get stuck filling in tedious forms.</p>
+        </article>
+
+        <article class="feature">
+          <div class="feature-icon"><img src="./images/dollar.png" alt=""></div>
+          <h3>Affordable Prices</h3>
+          <p>We don’t want you worrying about high monthly costs. We don’t want you worrying about high monthly costs. Our prices may be low, but we still offer the best coverage possible.</p>
+        </article>
+
+        <article class="feature">
+          <div class="feature-icon"><img src="./images/odam.png" alt=""></div>
+          <h3>People First</h3>
+          <p>Our plans aren’t full of conditions and clauses Our plans aren’t full of conditions and clauses to prevent payouts. We make sure you’re covered when you need it.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Banner -->
+    <section class="work-banner container">
+      <div class="banner-inner">
+        <h1>Find out more about how we work</h1>
+        <a href="#" class="btn-outline">How we work</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer container">
+    <div class="footer-top">
+      <div class="brand"><img src="./images/INSURE.png" alt=""></div>
+      <div class="social"><img src="./images/Group 13.png" alt=""></div>
+    </div>
+
+    <div class="footer-links">
+      <div>
+        <h4>OUR COMPANY</h4>
+        <ul>
+          <li><a href="#">HOW WE WORK</a></li>
+          <li><a href="#">WHY INSURE?</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>HELP ME</h4>
+        <ul>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">TERMS OF USE</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>CONTACT</h4>
+        <ul>
+          <li><a href="#">SALES</a></li>
+          <li><a href="#">SUPPORT</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>OTHERS</h4>
+        <ul>
+            <li><a href="#">CAREERS</a></li>
+            <li><a href="#">PRESS</a></li>
+        </ul>
+      </div>
+    </div>
+
+
+  </footer>
+
+  <script>
+    // Mobile nav toggle
+    const menuToggle = document.getElementById('menuToggle');
+    const mobileNav = document.getElementById('mobileNav');
+    menuToggle.addEventListener('click', () => {
+      mobileNav.classList.toggle('open');
+    });
+  </script>
+</body>
+</html>
